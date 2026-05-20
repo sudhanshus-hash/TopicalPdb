@@ -2,7 +2,7 @@
 
 Welcome to the official repository and documentation overview for **TopicalPdb**, a specialized repository of experimentally verified topically delivered peptides. This resource is designed to facilitate the scientific community in developing non-invasive peptide drug delivery systems.
 
-**Web Server:** [http://crdd.osdd.net/raghava/topicalpdb/](http://crdd.osdd.net/raghava/topicalpdb/)
+**Web Server:** https://webs.iiitd.edu.in/raghava/topicalpdb
 
 ## Citation
 
